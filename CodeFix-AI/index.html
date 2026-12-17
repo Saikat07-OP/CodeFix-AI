@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>CodeFix AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><div class="wrap"><a class="brand" href="#home">🛠️ <b>CodeFix AI</b></a><button id="mb" aria-label="Open menu">☰</button>
+<nav id="nv"><a href="#home">Home</a><a href="#analyzer">Code Analyzer</a><a href="#features">Features</a><a href="#how">How It Works</a><a href="#about">About</a></nav></div></header>
+<main>
+<section id="home" class="hero"><div class="wrap hg"><div>
+<h1>CodeFix AI</h1><p class="tag1">Detect Errors. Understand Problems. Fix Your Code.</p>
+<p class="lead">Paste Python, C, C++ or JavaScript and get plain-English explanations, line numbers and a corrected version you can review before applying.</p>
+<div class="row"><a class="btn pri" href="#analyzer">Open the Code Analyzer</a><button class="btn" id="demo">Try a broken Python example</button></div></div>
+<div class="win" aria-label="Example of a detected error"><div class="bar"><i></i><i></i><i></i></div>
+<pre><span class="k">def</span> <span class="f">greet</span>(name)<span class="sq">&nbsp;</span><span class="ghost">:</span>
+    <span class="f">print</span>(<span class="s">"Hello, "</span> + name)</pre>
+<div class="dc"><b>Line 1: Missing colon</b><p>Add a colon at the end of the line. A def statement opens a block.</p></div></div></div></section>
+
+<section id="analyzer"><div class="wrap"><h2>Code Analyzer</h2><p class="sub">Choose a language, paste your code or load an example, then press Analyze Code. Your code is checked in this page and is never run or uploaded.</p>
+<div class="card"><div class="tb"><select id="ls" aria-label="Language"><option value="python">Python</option><option value="c">C</option><option value="cpp">C++</option><option value="javascript">JavaScript</option></select>
+<select id="xs" aria-label="Example"></select><button class="btn" id="lx">Load Example</button><span class="sp"></span>
+<button class="btn" id="cp">Copy Code</button><button class="btn" id="cl">Clear Code</button><button class="btn pri" id="ab">Analyze Code</button></div>
+<div class="ed"><div class="gut" id="gut"></div><div class="stack"><pre id="hl" aria-hidden="true"></pre><textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code input"></textarea></div></div></div>
+<div id="out" aria-live="polite"></div></div></section>
+
+<section id="features"><div class="wrap"><h2>Features</h2><p class="sub">Built for beginners who want to know what went wrong and why.</p>
+<div class="g3"><div class="card"><span class="ic">🔍</span><h3>Syntax checks</h3><p>Finds unmatched brackets, missing colons, missing semicolons and unclosed strings.</p></div>
+<div class="card"><span class="ic">💬</span><h3>Plain-English explanations</h3><p>Every issue shows its line, the problem code, what it means and how to fix it.</p></div>
+<div class="card"><span class="ic">🩹</span><h3>Reviewable fixes</h3><p>Compare original and suggested code side by side, then copy or apply the fix.</p></div>
+<div class="card"><span class="ic">⚠️</span><h3>Honest warnings</h3><p>Guesses such as undefined names or = in a condition are labeled as warnings, not errors.</p></div>
+<div class="card"><span class="ic">🌐</span><h3>Four languages</h3><p>Python, C, C++ and JavaScript, with syntax highlighting and ready-made examples.</p></div>
+<div class="card"><span class="ic">🔒</span><h3>Private and safe</h3><p>Runs in your browser with no account, no API key, and no code execution.</p></div></div></div></section>
+
+<section id="how"><div class="wrap"><h2>How It Works</h2><p class="sub">Simple, rule-based analysis you can follow step by step.</p>
+<ol class="steps"><li><h3>Paste your code</h3><p>Type or paste code, or load an example, and pick the language.</p></li>
+<li><h3>Strip strings and comments</h3><p>The analyzer blanks them out so words inside text are never mistaken for code.</p></li>
+<li><h3>Apply the rules</h3><p>Brackets, colons, semicolons, indentation, includes and names are checked line by line.</p></li>
+<li><h3>Review the fix</h3><p>Read each explanation, compare the corrected code, then copy or apply it.</p></li></ol></div></section>
+
+<section id="about"><div class="wrap"><h2>About</h2><div class="ab"><div><h3>Objective</h3><p>This project, Programming Error Detection and Meaningful Correction Suggestions, helps learners find common coding mistakes and understand them in simple language instead of reading cryptic compiler output.</p>
+<h3>Why it matters for beginners</h3><p>A single missing colon or bracket can stop a program, and beginners often cannot tell why. Clear explanations with a corrected example turn each error into a lesson.</p></div>
+<div><h3>Limitations</h3><p>CodeFix AI uses simple rules, not a real compiler. It can miss errors and can flag valid code. Treat results as guidance, and always run your code in a proper compiler or interpreter.</p>
+<h3>Technology</h3><p>One self-contained page built with HTML, CSS and JavaScript. For JavaScript, the browser’s own parser also checks syntax without running the code.</p></div></div></div></section>
+</main>
+<footer><div class="wrap"><p><b>CodeFix AI</b>: Detect Errors. Understand Problems. Fix Your Code.</p><p>College project: Programming Error Detection and Meaningful Correction Suggestions</p></div></footer>
+<div id="toast" role="status"></div>
+<script src="script.js"></script></body></html>
